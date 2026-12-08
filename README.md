@@ -5,7 +5,8 @@
 ## What I’m building
 
 - **[lowsignal](https://lowsignal.cl) · Co-Founder & CEO.** A growth company bringing strategy, marketing, technology and AI together. We’ve worked with 20+ organizations across five industries.
-- **[mostly](https://mostly.cl) · Co-Founder.** An independent creative studio born from lowsignal. We build brands and bring them to life through design, merchandise and experiences.
+- **[mostly](https://mostly.cl) · Co-Founder.** An independent creative company born from lowsignal. We build brands and bring them to life through design, merchandise and experiences.
+- **[afterall](https://afterall.cl) · Co-Founder & CEO.** An AI company building intelligent agents and automation solutions to transform how businesses operate, engage and scale.
 
 ## Previously
 
